@@ -1,0 +1,6 @@
+chromadb==1.5.9
+tokenizers<1
+pandas
+folium
+streamlit
+streamlit-folium
